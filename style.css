@@ -1,0 +1,124 @@
+/* Reset & basics */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Poppins', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f8f9fb;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #004aad;
+  padding: 15px 40px;
+}
+.logo {
+  color: #fff;
+  font-size: 24px;
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+nav a:hover, .active {
+  color: #ffd700;
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #004aad, #007bff);
+  color: white;
+}
+.hero .profile-pic {
+  width: 150px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #fff;
+  animation: floaty 4s ease-in-out infinite;
+}
+@keyframes floaty {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+.btn {
+  display: inline-block;
+  background: #ffd700;
+  color: #004aad;
+  padding: 10px 20px;
+  border-radius: 25px;
+  margin-top: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: white;
+  color: #004aad;
+}
+
+/* About Section */
+.about {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+.about ul {
+  list-style: none;
+  padding-top: 10px;
+}
+.about li {
+  background: #004aad;
+  color: white;
+  margin: 8px auto;
+  padding: 10px;
+  border-radius: 8px;
+  width: 60%;
+}
+
+/* Contact Section */
+.contact {
+  padding: 60px 20px;
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+.contact input, .contact textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+.contact button {
+  background: #004aad;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.contact button:hover {
+  background: #007bff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  background: #004aad;
+  color: white;
+  padding: 10px 0;
+  margin-top: 40px;
+}
